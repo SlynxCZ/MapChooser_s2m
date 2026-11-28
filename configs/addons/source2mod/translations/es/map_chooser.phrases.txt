@@ -1,0 +1,164 @@
+// MapChooser_s2m: Spanish phrases (es). The English text and the #format lines are in ../map_chooser.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"es"		"[MapChooser]"
+	}
+	"Vote Title"
+	{
+		"es"		"Vota el próximo mapa"
+	}
+	"Vote Extend"
+	{
+		"es"		"Extender este mapa"
+	}
+	"Vote Started"
+	{
+		"es"		"¡Vota el próximo mapa! La votación termina en {1} segundos."
+	}
+	"Voted For"
+	{
+		"es"		"Has votado por {1}."
+	}
+	"Vote Won"
+	{
+		"es"		"El próximo mapa es {1} ({2} de {3} votos)."
+	}
+	"Vote No Votes"
+	{
+		"es"		"Nadie votó: el próximo mapa es {1}, elegido al azar."
+	}
+	"Vote Extended"
+	{
+		"es"		"El mapa se extiende ({1} de {2} votos)."
+	}
+	"Vote In Progress"
+	{
+		"es"		"Ya hay una votación de mapa en curso."
+	}
+	"Rtv Requested"
+	{
+		"es"		"{1} quiere cambiar de mapa ({2}/{3}). Escribe !rtv si estás de acuerdo."
+	}
+	"Rtv Already Voted"
+	{
+		"es"		"Ya has votado por cambiar de mapa ({1}/{2})."
+	}
+	"Rtv Passed"
+	{
+		"es"		"Suficientes jugadores quieren otro mapa."
+	}
+	"Rtv Already Passed"
+	{
+		"es"		"El cambio de mapa ya está decidido."
+	}
+	"Rtv Not Yet"
+	{
+		"es"		"La votación para cambiar de mapa se abre en {1} segundos."
+	}
+	"Rtv Min Players"
+	{
+		"es"		"La votación para cambiar de mapa necesita al menos {1} jugadores."
+	}
+	"Rtv Disabled"
+	{
+		"es"		"La votación para cambiar de mapa está desactivada en este servidor."
+	}
+	"Changing Soon"
+	{
+		"es"		"El mapa cambia en unos segundos."
+	}
+	"Changing Round End"
+	{
+		"es"		"El mapa cambia al final de esta ronda."
+	}
+	"Changing Map End"
+	{
+		"es"		"El mapa cambia cuando termine la partida."
+	}
+	"Nominate Title"
+	{
+		"es"		"Nominar un mapa"
+	}
+	"Nominated"
+	{
+		"es"		"{1} nominó {2}."
+	}
+	"Nomination Changed"
+	{
+		"es"		"{1} cambió su nominación a {2}."
+	}
+	"Nominations Closed"
+	{
+		"es"		"Las nominaciones están cerradas: el próximo mapa se está eligiendo o ya está elegido."
+	}
+	"Nominations Full"
+	{
+		"es"		"La votación no tiene sitio para otra nominación."
+	}
+	"Nominations Disabled"
+	{
+		"es"		"Las nominaciones están desactivadas en este servidor."
+	}
+	"Map Not In List"
+	{
+		"es"		"Ningún mapa de la lista coincide con \"{1}\"."
+	}
+	"Map Ambiguous"
+	{
+		"es"		"\"{1}\" coincide con varios mapas; escribe más del nombre o !nominate para ver la lista."
+	}
+	"Map Is Current"
+	{
+		"es"		"{1} es el mapa actual."
+	}
+	"Map Is Recent"
+	{
+		"es"		"{1} se jugó recientemente."
+	}
+	"Map Already Nominated"
+	{
+		"es"		"{1} ya está nominado."
+	}
+	"Map Already Yours"
+	{
+		"es"		"{1} ya es tu nominación."
+	}
+	"Next Map"
+	{
+		"es"		"Próximo mapa: {1}"
+	}
+	"Next Map Pending"
+	{
+		"es"		"Próximo mapa: lo decide la votación."
+	}
+	"Time Left"
+	{
+		"es"		"Tiempo restante en este mapa: {1}:{2}"
+	}
+	"Rounds Left"
+	{
+		"es"		"Rondas restantes en este mapa: {1}"
+	}
+	"No Time Limit"
+	{
+		"es"		"Este mapa no tiene límite de tiempo ni de rondas."
+	}
+	"Next Map Set"
+	{
+		"es"		"Un admin ha fijado el próximo mapa: {1}"
+	}
+	"Setnextmap Usage"
+	{
+		"es"		"Uso: setnextmap <mapa>"
+	}
+	"Map Not Found"
+	{
+		"es"		"El servidor no tiene el mapa \"{1}\"."
+	}
+	"Players Only"
+	{
+		"es"		"Solo los jugadores pueden usar esto."
+	}
+}

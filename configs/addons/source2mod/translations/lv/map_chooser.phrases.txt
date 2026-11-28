@@ -1,0 +1,164 @@
+// MapChooser_s2m: Latvian phrases (lv). The English text and the #format lines are in ../map_chooser.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"lv"		"[MapChooser]"
+	}
+	"Vote Title"
+	{
+		"lv"		"Balsojiet par nākamo karti"
+	}
+	"Vote Extend"
+	{
+		"lv"		"Pagarināt šo karti"
+	}
+	"Vote Started"
+	{
+		"lv"		"Balsojiet par nākamo karti! Balsošana beigsies pēc {1} sekundēm."
+	}
+	"Voted For"
+	{
+		"lv"		"Tu nobalsoji par {1}."
+	}
+	"Vote Won"
+	{
+		"lv"		"Nākamā karte ir {1} ({2} no {3} balsīm)."
+	}
+	"Vote No Votes"
+	{
+		"lv"		"Neviens nenobalsoja: nākamā karte ir {1}, izvēlēta nejauši."
+	}
+	"Vote Extended"
+	{
+		"lv"		"Karte tiek pagarināta ({1} no {2} balsīm)."
+	}
+	"Vote In Progress"
+	{
+		"lv"		"Kartes balsošana jau notiek."
+	}
+	"Rtv Requested"
+	{
+		"lv"		"{1} vēlas mainīt karti ({2}/{3}). Raksti !rtv, ja piekrīti."
+	}
+	"Rtv Already Voted"
+	{
+		"lv"		"Tu jau vēlies mainīt karti ({1}/{2})."
+	}
+	"Rtv Passed"
+	{
+		"lv"		"Pietiekami daudz spēlētāju vēlas citu karti."
+	}
+	"Rtv Already Passed"
+	{
+		"lv"		"Kartes maiņa jau ir izlemta."
+	}
+	"Rtv Not Yet"
+	{
+		"lv"		"Balsošana par kartes maiņu atvērsies pēc {1} sekundēm."
+	}
+	"Rtv Min Players"
+	{
+		"lv"		"Balsošanai par kartes maiņu vajag vismaz {1} spēlētājus."
+	}
+	"Rtv Disabled"
+	{
+		"lv"		"Balsošana par kartes maiņu šajā serverī ir izslēgta."
+	}
+	"Changing Soon"
+	{
+		"lv"		"Karte mainīsies pēc dažām sekundēm."
+	}
+	"Changing Round End"
+	{
+		"lv"		"Karte mainīsies šī raunda beigās."
+	}
+	"Changing Map End"
+	{
+		"lv"		"Karte mainīsies, kad beigsies mačs."
+	}
+	"Nominate Title"
+	{
+		"lv"		"Nominēt karti"
+	}
+	"Nominated"
+	{
+		"lv"		"{1} nominēja {2}."
+	}
+	"Nomination Changed"
+	{
+		"lv"		"{1} nomainīja savu nomināciju uz {2}."
+	}
+	"Nominations Closed"
+	{
+		"lv"		"Nominācijas ir slēgtas: nākamā karte tiek vai jau ir izvēlēta."
+	}
+	"Nominations Full"
+	{
+		"lv"		"Balsošanā vairs nav vietas citai nominācijai."
+	}
+	"Nominations Disabled"
+	{
+		"lv"		"Nominācijas šajā serverī ir izslēgtas."
+	}
+	"Map Not In List"
+	{
+		"lv"		"Neviena saraksta karte neatbilst \"{1}\"."
+	}
+	"Map Ambiguous"
+	{
+		"lv"		"\"{1}\" atbilst vairākām kartēm; uzraksti vairāk no nosaukuma vai !nominate, lai redzētu sarakstu."
+	}
+	"Map Is Current"
+	{
+		"lv"		"{1} ir karte, uz kuras tu šobrīd esi."
+	}
+	"Map Is Recent"
+	{
+		"lv"		"{1} nesen tika spēlēta."
+	}
+	"Map Already Nominated"
+	{
+		"lv"		"{1} jau ir nominēta."
+	}
+	"Map Already Yours"
+	{
+		"lv"		"{1} jau ir tava nominācija."
+	}
+	"Next Map"
+	{
+		"lv"		"Nākamā karte: {1}"
+	}
+	"Next Map Pending"
+	{
+		"lv"		"Nākamā karte: izlems balsošana."
+	}
+	"Time Left"
+	{
+		"lv"		"Atlikušais laiks šajā kartē: {1}:{2}"
+	}
+	"Rounds Left"
+	{
+		"lv"		"Atlikušie raundi šajā kartē: {1}"
+	}
+	"No Time Limit"
+	{
+		"lv"		"Šai kartei nav laika vai raundu limita."
+	}
+	"Next Map Set"
+	{
+		"lv"		"Admins iestatīja nākamo karti: {1}"
+	}
+	"Setnextmap Usage"
+	{
+		"lv"		"Lietojums: setnextmap <karte>"
+	}
+	"Map Not Found"
+	{
+		"lv"		"Serverī nav kartes \"{1}\"."
+	}
+	"Players Only"
+	{
+		"lv"		"To var izmantot tikai spēlētāji."
+	}
+}

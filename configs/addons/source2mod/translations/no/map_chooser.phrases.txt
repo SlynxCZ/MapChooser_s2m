@@ -1,0 +1,164 @@
+// MapChooser_s2m: Norwegian phrases (no). The English text and the #format lines are in ../map_chooser.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"no"		"[MapChooser]"
+	}
+	"Vote Title"
+	{
+		"no"		"Stem over neste bane"
+	}
+	"Vote Extend"
+	{
+		"no"		"Forleng denne banen"
+	}
+	"Vote Started"
+	{
+		"no"		"Stem over neste bane! Avstemningen slutter om {1} sekunder."
+	}
+	"Voted For"
+	{
+		"no"		"Du stemte på {1}."
+	}
+	"Vote Won"
+	{
+		"no"		"Neste bane er {1} ({2} av {3} stemmer)."
+	}
+	"Vote No Votes"
+	{
+		"no"		"Ingen stemte: neste bane er {1}, valgt tilfeldig."
+	}
+	"Vote Extended"
+	{
+		"no"		"Banen forlenges ({1} av {2} stemmer)."
+	}
+	"Vote In Progress"
+	{
+		"no"		"En baneavstemning pågår allerede."
+	}
+	"Rtv Requested"
+	{
+		"no"		"{1} vil bytte bane ({2}/{3}). Skriv !rtv hvis du er enig."
+	}
+	"Rtv Already Voted"
+	{
+		"no"		"Du har allerede stemt for å bytte bane ({1}/{2})."
+	}
+	"Rtv Passed"
+	{
+		"no"		"Nok spillere vil ha en annen bane."
+	}
+	"Rtv Already Passed"
+	{
+		"no"		"Banebyttet er allerede bestemt."
+	}
+	"Rtv Not Yet"
+	{
+		"no"		"Avstemning om banebytte åpner om {1} sekunder."
+	}
+	"Rtv Min Players"
+	{
+		"no"		"Avstemning om banebytte krever minst {1} spillere."
+	}
+	"Rtv Disabled"
+	{
+		"no"		"Avstemning om banebytte er slått av på denne serveren."
+	}
+	"Changing Soon"
+	{
+		"no"		"Banen byttes om noen sekunder."
+	}
+	"Changing Round End"
+	{
+		"no"		"Banen byttes på slutten av denne runden."
+	}
+	"Changing Map End"
+	{
+		"no"		"Banen byttes når kampen er over."
+	}
+	"Nominate Title"
+	{
+		"no"		"Nominer en bane"
+	}
+	"Nominated"
+	{
+		"no"		"{1} nominerte {2}."
+	}
+	"Nomination Changed"
+	{
+		"no"		"{1} endret nominasjonen sin til {2}."
+	}
+	"Nominations Closed"
+	{
+		"no"		"Nominasjoner er stengt: neste bane velges eller er allerede valgt."
+	}
+	"Nominations Full"
+	{
+		"no"		"Det er ikke plass til flere nominasjoner i avstemningen."
+	}
+	"Nominations Disabled"
+	{
+		"no"		"Nominasjoner er slått av på denne serveren."
+	}
+	"Map Not In List"
+	{
+		"no"		"Ingen bane i listen samsvarer med \"{1}\"."
+	}
+	"Map Ambiguous"
+	{
+		"no"		"Flere baner samsvarer med \"{1}\"; skriv mer av navnet, eller !nominate for listen."
+	}
+	"Map Is Current"
+	{
+		"no"		"{1} er den nåværende banen."
+	}
+	"Map Is Recent"
+	{
+		"no"		"{1} ble spilt nylig."
+	}
+	"Map Already Nominated"
+	{
+		"no"		"{1} er allerede nominert."
+	}
+	"Map Already Yours"
+	{
+		"no"		"{1} er allerede din nominasjon."
+	}
+	"Next Map"
+	{
+		"no"		"Neste bane: {1}"
+	}
+	"Next Map Pending"
+	{
+		"no"		"Neste bane: avgjøres ved avstemning."
+	}
+	"Time Left"
+	{
+		"no"		"Gjenstående tid på denne banen: {1}:{2}"
+	}
+	"Rounds Left"
+	{
+		"no"		"Gjenstående runder på denne banen: {1}"
+	}
+	"No Time Limit"
+	{
+		"no"		"Denne banen har ingen tids- eller rundegrense."
+	}
+	"Next Map Set"
+	{
+		"no"		"En admin har satt neste bane: {1}"
+	}
+	"Setnextmap Usage"
+	{
+		"no"		"Bruk: setnextmap <bane>"
+	}
+	"Map Not Found"
+	{
+		"no"		"Serveren har ingen bane \"{1}\"."
+	}
+	"Players Only"
+	{
+		"no"		"Bare spillere kan bruke dette."
+	}
+}

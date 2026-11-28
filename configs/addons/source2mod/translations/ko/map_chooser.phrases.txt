@@ -1,0 +1,164 @@
+// MapChooser_s2m: Korean phrases (ko). The English text and the #format lines are in ../map_chooser.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"ko"		"[MapChooser]"
+	}
+	"Vote Title"
+	{
+		"ko"		"다음 맵 투표"
+	}
+	"Vote Extend"
+	{
+		"ko"		"현재 맵 연장"
+	}
+	"Vote Started"
+	{
+		"ko"		"다음 맵을 투표하세요! {1}초 후에 종료됩니다."
+	}
+	"Voted For"
+	{
+		"ko"		"{1}에 투표했습니다."
+	}
+	"Vote Won"
+	{
+		"ko"		"다음 맵은 {1}입니다 ({3}표 중 {2}표)."
+	}
+	"Vote No Votes"
+	{
+		"ko"		"아무도 투표하지 않아 다음 맵은 무작위로 {1}(으)로 정해졌습니다."
+	}
+	"Vote Extended"
+	{
+		"ko"		"맵이 연장됩니다 ({2}표 중 {1}표)."
+	}
+	"Vote In Progress"
+	{
+		"ko"		"이미 맵 투표가 진행 중입니다."
+	}
+	"Rtv Requested"
+	{
+		"ko"		"{1}님이 맵 변경을 원합니다 ({2}/{3}). 동의하면 !rtv를 입력하세요."
+	}
+	"Rtv Already Voted"
+	{
+		"ko"		"이미 맵 변경에 투표했습니다 ({1}/{2})."
+	}
+	"Rtv Passed"
+	{
+		"ko"		"충분한 플레이어가 다른 맵을 원합니다."
+	}
+	"Rtv Already Passed"
+	{
+		"ko"		"맵 변경이 이미 결정되었습니다."
+	}
+	"Rtv Not Yet"
+	{
+		"ko"		"RTV는 {1}초 후에 사용할 수 있습니다."
+	}
+	"Rtv Min Players"
+	{
+		"ko"		"RTV에는 최소 {1}명의 플레이어가 필요합니다."
+	}
+	"Rtv Disabled"
+	{
+		"ko"		"이 서버에서는 RTV가 꺼져 있습니다."
+	}
+	"Changing Soon"
+	{
+		"ko"		"몇 초 후에 맵이 변경됩니다."
+	}
+	"Changing Round End"
+	{
+		"ko"		"이번 라운드가 끝나면 맵이 변경됩니다."
+	}
+	"Changing Map End"
+	{
+		"ko"		"경기가 끝나면 맵이 변경됩니다."
+	}
+	"Nominate Title"
+	{
+		"ko"		"맵 추천"
+	}
+	"Nominated"
+	{
+		"ko"		"{1}님이 {2}을(를) 추천했습니다."
+	}
+	"Nomination Changed"
+	{
+		"ko"		"{1}님이 추천을 {2}(으)로 변경했습니다."
+	}
+	"Nominations Closed"
+	{
+		"ko"		"추천이 마감되었습니다: 다음 맵을 고르는 중이거나 이미 정해졌습니다."
+	}
+	"Nominations Full"
+	{
+		"ko"		"투표에 더 이상 추천을 추가할 자리가 없습니다."
+	}
+	"Nominations Disabled"
+	{
+		"ko"		"이 서버에서는 맵 추천이 꺼져 있습니다."
+	}
+	"Map Not In List"
+	{
+		"ko"		"목록에 \"{1}\"와(과) 일치하는 맵이 없습니다."
+	}
+	"Map Ambiguous"
+	{
+		"ko"		"\"{1}\"와(과) 일치하는 맵이 여러 개입니다. 이름을 더 입력하거나 !nominate로 목록을 보세요."
+	}
+	"Map Is Current"
+	{
+		"ko"		"{1}은(는) 현재 플레이 중인 맵입니다."
+	}
+	"Map Is Recent"
+	{
+		"ko"		"{1}은(는) 최근에 플레이했습니다."
+	}
+	"Map Already Nominated"
+	{
+		"ko"		"{1}은(는) 이미 추천되었습니다."
+	}
+	"Map Already Yours"
+	{
+		"ko"		"{1}은(는) 이미 당신이 추천한 맵입니다."
+	}
+	"Next Map"
+	{
+		"ko"		"다음 맵: {1}"
+	}
+	"Next Map Pending"
+	{
+		"ko"		"다음 맵: 투표로 결정됩니다."
+	}
+	"Time Left"
+	{
+		"ko"		"이 맵의 남은 시간: {1}:{2}"
+	}
+	"Rounds Left"
+	{
+		"ko"		"이 맵의 남은 라운드: {1}"
+	}
+	"No Time Limit"
+	{
+		"ko"		"이 맵에는 시간 제한이나 라운드 제한이 없습니다."
+	}
+	"Next Map Set"
+	{
+		"ko"		"관리자가 다음 맵을 설정했습니다: {1}"
+	}
+	"Setnextmap Usage"
+	{
+		"ko"		"사용법: setnextmap <맵>"
+	}
+	"Map Not Found"
+	{
+		"ko"		"서버에 \"{1}\" 맵이 없습니다."
+	}
+	"Players Only"
+	{
+		"ko"		"플레이어만 사용할 수 있습니다."
+	}
+}

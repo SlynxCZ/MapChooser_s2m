@@ -1,0 +1,164 @@
+// MapChooser_s2m: Vietnamese phrases (vi). The English text and the #format lines are in ../map_chooser.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"vi"		"[MapChooser]"
+	}
+	"Vote Title"
+	{
+		"vi"		"Bỏ phiếu chọn map tiếp theo"
+	}
+	"Vote Extend"
+	{
+		"vi"		"Gia hạn map này"
+	}
+	"Vote Started"
+	{
+		"vi"		"Hãy bỏ phiếu chọn map tiếp theo! Kết thúc sau {1} giây."
+	}
+	"Voted For"
+	{
+		"vi"		"Bạn đã bầu cho {1}."
+	}
+	"Vote Won"
+	{
+		"vi"		"Map tiếp theo là {1} ({2} trên {3} phiếu)."
+	}
+	"Vote No Votes"
+	{
+		"vi"		"Không ai bỏ phiếu: map tiếp theo là {1}, được chọn ngẫu nhiên."
+	}
+	"Vote Extended"
+	{
+		"vi"		"Map được gia hạn ({1} trên {2} phiếu)."
+	}
+	"Vote In Progress"
+	{
+		"vi"		"Đang có một cuộc bỏ phiếu chọn map."
+	}
+	"Rtv Requested"
+	{
+		"vi"		"{1} muốn đổi map ({2}/{3}). Gõ !rtv nếu đồng ý."
+	}
+	"Rtv Already Voted"
+	{
+		"vi"		"Bạn đã yêu cầu đổi map rồi ({1}/{2})."
+	}
+	"Rtv Passed"
+	{
+		"vi"		"Đã đủ người chơi muốn đổi map."
+	}
+	"Rtv Already Passed"
+	{
+		"vi"		"Việc đổi map đã được quyết định."
+	}
+	"Rtv Not Yet"
+	{
+		"vi"		"RTV sẽ mở sau {1} giây."
+	}
+	"Rtv Min Players"
+	{
+		"vi"		"RTV cần ít nhất {1} người chơi."
+	}
+	"Rtv Disabled"
+	{
+		"vi"		"RTV đã bị tắt trên server này."
+	}
+	"Changing Soon"
+	{
+		"vi"		"Map sẽ đổi sau vài giây."
+	}
+	"Changing Round End"
+	{
+		"vi"		"Map sẽ đổi khi kết thúc hiệp này."
+	}
+	"Changing Map End"
+	{
+		"vi"		"Map sẽ đổi khi trận đấu kết thúc."
+	}
+	"Nominate Title"
+	{
+		"vi"		"Đề cử map"
+	}
+	"Nominated"
+	{
+		"vi"		"{1} đã đề cử {2}."
+	}
+	"Nomination Changed"
+	{
+		"vi"		"{1} đã đổi đề cử thành {2}."
+	}
+	"Nominations Closed"
+	{
+		"vi"		"Đã đóng đề cử: map tiếp theo đang được chọn hoặc đã được chọn."
+	}
+	"Nominations Full"
+	{
+		"vi"		"Cuộc bỏ phiếu không còn chỗ cho đề cử khác."
+	}
+	"Nominations Disabled"
+	{
+		"vi"		"Đề cử đã bị tắt trên server này."
+	}
+	"Map Not In List"
+	{
+		"vi"		"Không có map nào trong danh sách khớp với \"{1}\"."
+	}
+	"Map Ambiguous"
+	{
+		"vi"		"Có nhiều map khớp với \"{1}\"; hãy gõ thêm tên, hoặc dùng !nominate để xem danh sách."
+	}
+	"Map Is Current"
+	{
+		"vi"		"{1} là map bạn đang chơi."
+	}
+	"Map Is Recent"
+	{
+		"vi"		"{1} vừa được chơi gần đây."
+	}
+	"Map Already Nominated"
+	{
+		"vi"		"{1} đã được đề cử rồi."
+	}
+	"Map Already Yours"
+	{
+		"vi"		"{1} đã là đề cử của bạn."
+	}
+	"Next Map"
+	{
+		"vi"		"Map tiếp theo: {1}"
+	}
+	"Next Map Pending"
+	{
+		"vi"		"Map tiếp theo: do bỏ phiếu quyết định."
+	}
+	"Time Left"
+	{
+		"vi"		"Thời gian còn lại của map: {1}:{2}"
+	}
+	"Rounds Left"
+	{
+		"vi"		"Số hiệp còn lại của map: {1}"
+	}
+	"No Time Limit"
+	{
+		"vi"		"Map này không giới hạn thời gian hay số hiệp."
+	}
+	"Next Map Set"
+	{
+		"vi"		"Admin đã đặt map tiếp theo: {1}"
+	}
+	"Setnextmap Usage"
+	{
+		"vi"		"Cách dùng: setnextmap <map>"
+	}
+	"Map Not Found"
+	{
+		"vi"		"Server không có map \"{1}\"."
+	}
+	"Players Only"
+	{
+		"vi"		"Chỉ người chơi mới dùng được lệnh này."
+	}
+}

@@ -1,0 +1,164 @@
+// MapChooser_s2m: Simplified Chinese phrases (chi). The English text and the #format lines are in ../map_chooser.phrases.txt.
+"Phrases"
+{
+	"Prefix"
+	{
+		"chi"		"[MapChooser]"
+	}
+	"Vote Title"
+	{
+		"chi"		"投票选择下一张地图"
+	}
+	"Vote Extend"
+	{
+		"chi"		"延长当前地图"
+	}
+	"Vote Started"
+	{
+		"chi"		"投票选择下一张地图！投票将在 {1} 秒后结束。"
+	}
+	"Voted For"
+	{
+		"chi"		"你投票给了 {1}。"
+	}
+	"Vote Won"
+	{
+		"chi"		"下一张地图是 {1}（{3} 票中获得 {2} 票）。"
+	}
+	"Vote No Votes"
+	{
+		"chi"		"无人投票：随机选出的下一张地图是 {1}。"
+	}
+	"Vote Extended"
+	{
+		"chi"		"当前地图已延长（{2} 票中获得 {1} 票）。"
+	}
+	"Vote In Progress"
+	{
+		"chi"		"地图投票已在进行中。"
+	}
+	"Rtv Requested"
+	{
+		"chi"		"{1} 想要更换地图（{2}/{3}）。同意请输入 !rtv。"
+	}
+	"Rtv Already Voted"
+	{
+		"chi"		"你已经投票要求更换地图（{1}/{2}）。"
+	}
+	"Rtv Passed"
+	{
+		"chi"		"足够多的玩家想要更换地图。"
+	}
+	"Rtv Already Passed"
+	{
+		"chi"		"更换地图已经决定。"
+	}
+	"Rtv Not Yet"
+	{
+		"chi"		"{1} 秒后才能发起 RTV。"
+	}
+	"Rtv Min Players"
+	{
+		"chi"		"RTV 至少需要 {1} 名玩家。"
+	}
+	"Rtv Disabled"
+	{
+		"chi"		"本服务器已关闭 RTV。"
+	}
+	"Changing Soon"
+	{
+		"chi"		"地图将在几秒后更换。"
+	}
+	"Changing Round End"
+	{
+		"chi"		"地图将在本回合结束时更换。"
+	}
+	"Changing Map End"
+	{
+		"chi"		"地图将在比赛结束时更换。"
+	}
+	"Nominate Title"
+	{
+		"chi"		"提名地图"
+	}
+	"Nominated"
+	{
+		"chi"		"{1} 提名了 {2}。"
+	}
+	"Nomination Changed"
+	{
+		"chi"		"{1} 将提名改为 {2}。"
+	}
+	"Nominations Closed"
+	{
+		"chi"		"提名已关闭：下一张地图正在选择或已经选定。"
+	}
+	"Nominations Full"
+	{
+		"chi"		"投票中已没有空位容纳更多提名。"
+	}
+	"Nominations Disabled"
+	{
+		"chi"		"本服务器已关闭提名。"
+	}
+	"Map Not In List"
+	{
+		"chi"		"列表中没有与 \"{1}\" 匹配的地图。"
+	}
+	"Map Ambiguous"
+	{
+		"chi"		"有多张地图与 \"{1}\" 匹配；请输入更完整的名称，或输入 !nominate 查看列表。"
+	}
+	"Map Is Current"
+	{
+		"chi"		"{1} 是当前地图。"
+	}
+	"Map Is Recent"
+	{
+		"chi"		"{1} 最近已经玩过。"
+	}
+	"Map Already Nominated"
+	{
+		"chi"		"{1} 已被提名。"
+	}
+	"Map Already Yours"
+	{
+		"chi"		"{1} 已经是你的提名。"
+	}
+	"Next Map"
+	{
+		"chi"		"下一张地图：{1}"
+	}
+	"Next Map Pending"
+	{
+		"chi"		"下一张地图：由投票决定。"
+	}
+	"Time Left"
+	{
+		"chi"		"当前地图剩余时间：{1}:{2}"
+	}
+	"Rounds Left"
+	{
+		"chi"		"当前地图剩余回合：{1}"
+	}
+	"No Time Limit"
+	{
+		"chi"		"当前地图没有时间或回合限制。"
+	}
+	"Next Map Set"
+	{
+		"chi"		"管理员设置了下一张地图：{1}"
+	}
+	"Setnextmap Usage"
+	{
+		"chi"		"用法：setnextmap <地图>"
+	}
+	"Map Not Found"
+	{
+		"chi"		"服务器上没有地图 \"{1}\"。"
+	}
+	"Players Only"
+	{
+		"chi"		"只有玩家可以使用此功能。"
+	}
+}
