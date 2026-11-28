@@ -1,0 +1,238 @@
+// MapChooser_s2m: every line the plugin prints. A language of your own goes
+// next to "en" in each phrase (or into translations/<code>/map_chooser.phrases.txt).
+"Phrases"
+{
+	"Prefix"
+	{
+		"en"		"[MapChooser]"
+		"cze"		"[MapChooser]"
+	}
+
+	// ---- the vote ----
+	"Vote Title"
+	{
+		"en"		"Vote for the next map"
+		"cze"		"Hlasování o další mapě"
+	}
+	"Vote Extend"
+	{
+		"en"		"Extend this map"
+		"cze"		"Prodloužit tuto mapu"
+	}
+	"Vote Started"
+	{
+		"#format"	"{1:d}"
+		"en"		"Vote for the next map! It ends in {1} seconds."
+		"cze"		"Hlasujte o další mapě! Hlasování končí za {1} s."
+	}
+	"Voted For"
+	{
+		"#format"	"{1:s}"
+		"en"		"You voted for {1}."
+		"cze"		"Hlasoval jsi pro {1}."
+	}
+	"Vote Won"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"en"		"The next map is {1} ({2} of {3} votes)."
+		"cze"		"Další mapa je {1} ({2} z {3} hlasů)."
+	}
+	"Vote No Votes"
+	{
+		"#format"	"{1:s}"
+		"en"		"Nobody voted: the next map is {1}, drawn at random."
+		"cze"		"Nikdo nehlasoval: další mapa je {1}, vybraná náhodně."
+	}
+	"Vote Extended"
+	{
+		"#format"	"{1:d},{2:d}"
+		"en"		"The map is extended ({1} of {2} votes)."
+		"cze"		"Mapa se prodlužuje ({1} z {2} hlasů)."
+	}
+	"Vote In Progress"
+	{
+		"en"		"A map vote is running already."
+		"cze"		"Hlasování o mapě už probíhá."
+	}
+
+	// ---- rock the vote ----
+	"Rtv Requested"
+	{
+		"#format"	"{1:s},{2:d},{3:d}"
+		"en"		"{1} wants to change the map ({2}/{3}). Type !rtv to agree."
+		"cze"		"{1} chce změnit mapu ({2}/{3}). Napiš !rtv, pokud souhlasíš."
+	}
+	"Rtv Already Voted"
+	{
+		"#format"	"{1:d},{2:d}"
+		"en"		"You already want to change the map ({1}/{2})."
+		"cze"		"Pro změnu mapy už jsi hlasoval ({1}/{2})."
+	}
+	"Rtv Passed"
+	{
+		"en"		"Enough players want another map."
+		"cze"		"Dost hráčů chce jinou mapu."
+	}
+	"Rtv Already Passed"
+	{
+		"en"		"The map change is decided already."
+		"cze"		"Změna mapy už je rozhodnutá."
+	}
+	"Rtv Not Yet"
+	{
+		"#format"	"{1:d}"
+		"en"		"Rock the vote opens in {1} seconds."
+		"cze"		"Hlasovat o změně mapy půjde za {1} s."
+	}
+	"Rtv Min Players"
+	{
+		"#format"	"{1:d}"
+		"en"		"Rock the vote needs at least {1} players."
+		"cze"		"Hlasování o změně mapy potřebuje aspoň {1} hráčů."
+	}
+	"Rtv Disabled"
+	{
+		"en"		"Rock the vote is off on this server."
+		"cze"		"Hlasování o změně mapy je na tomto serveru vypnuté."
+	}
+	"Changing Soon"
+	{
+		"en"		"The map changes in a few seconds."
+		"cze"		"Mapa se za pár sekund změní."
+	}
+	"Changing Round End"
+	{
+		"en"		"The map changes at the end of this round."
+		"cze"		"Mapa se změní na konci tohoto kola."
+	}
+	"Changing Map End"
+	{
+		"en"		"The map changes when the match ends."
+		"cze"		"Mapa se změní po skončení zápasu."
+	}
+
+	// ---- nominations ----
+	"Nominate Title"
+	{
+		"en"		"Nominate a map"
+		"cze"		"Nominovat mapu"
+	}
+	"Nominated"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{1} nominated {2}."
+		"cze"		"{1} nominoval {2}."
+	}
+	"Nomination Changed"
+	{
+		"#format"	"{1:s},{2:s}"
+		"en"		"{1} changed their nomination to {2}."
+		"cze"		"{1} změnil nominaci na {2}."
+	}
+	"Nominations Closed"
+	{
+		"en"		"Nominations are closed: the next map is being or has been chosen."
+		"cze"		"Nominace jsou uzavřené: další mapa se vybírá nebo už je vybraná."
+	}
+	"Nominations Full"
+	{
+		"en"		"The vote has no room for another nomination."
+		"cze"		"V hlasování už není místo na další nominaci."
+	}
+	"Nominations Disabled"
+	{
+		"en"		"Nominations are off on this server."
+		"cze"		"Nominace jsou na tomto serveru vypnuté."
+	}
+	"Map Not In List"
+	{
+		"#format"	"{1:s}"
+		"en"		"No map of the list matches \"{1}\"."
+		"cze"		"Žádná mapa ze seznamu neodpovídá \"{1}\"."
+	}
+	"Map Ambiguous"
+	{
+		"#format"	"{1:s}"
+		"en"		"More than one map matches \"{1}\"; type more of the name, or !nominate for the list."
+		"cze"		"\"{1}\" odpovídá více mapám; napiš víc z názvu, nebo !nominate pro seznam."
+	}
+	"Map Is Current"
+	{
+		"#format"	"{1:s}"
+		"en"		"{1} is the map you are on."
+		"cze"		"{1} je mapa, na které právě jste."
+	}
+	"Map Is Recent"
+	{
+		"#format"	"{1:s}"
+		"en"		"{1} was played recently."
+		"cze"		"{1} se hrála nedávno."
+	}
+	"Map Already Nominated"
+	{
+		"#format"	"{1:s}"
+		"en"		"{1} is nominated already."
+		"cze"		"{1} už je nominovaná."
+	}
+	"Map Already Yours"
+	{
+		"#format"	"{1:s}"
+		"en"		"{1} is your nomination already."
+		"cze"		"{1} už je tvoje nominace."
+	}
+
+	// ---- nextmap, timeleft ----
+	"Next Map"
+	{
+		"#format"	"{1:s}"
+		"en"		"Next map: {1}"
+		"cze"		"Další mapa: {1}"
+	}
+	"Next Map Pending"
+	{
+		"en"		"Next map: decided by the vote."
+		"cze"		"Další mapa: rozhodne hlasování."
+	}
+	"Time Left"
+	{
+		"#format"	"{1:d},{2:02d}"
+		"en"		"Time left on this map: {1}:{2}"
+		"cze"		"Zbývající čas na této mapě: {1}:{2}"
+	}
+	"Rounds Left"
+	{
+		"#format"	"{1:d}"
+		"en"		"Rounds left on this map: {1}"
+		"cze"		"Zbývající kola na této mapě: {1}"
+	}
+	"No Time Limit"
+	{
+		"en"		"This map has no time or round limit."
+		"cze"		"Tato mapa nemá časový ani kolový limit."
+	}
+
+	// ---- admin ----
+	"Next Map Set"
+	{
+		"#format"	"{1:s}"
+		"en"		"An admin set the next map: {1}"
+		"cze"		"Admin nastavil další mapu: {1}"
+	}
+	"Setnextmap Usage"
+	{
+		"en"		"Usage: setnextmap <map>"
+		"cze"		"Použití: setnextmap <mapa>"
+	}
+	"Map Not Found"
+	{
+		"#format"	"{1:s}"
+		"en"		"The server has no map \"{1}\"."
+		"cze"		"Server nemá mapu \"{1}\"."
+	}
+
+	"Players Only"
+	{
+		"en"		"Only players can use this."
+		"cze"		"Tohle můžou použít jen hráči."
+	}
+}

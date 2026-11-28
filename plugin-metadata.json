@@ -1,0 +1,8 @@
+{
+    "name": "map_chooser",
+    "display_name": "MapChooser",
+    "description": "Map voting: rock the vote, nominations, the end-of-map vote with extend, and the next map",
+    "author": "Slynx (˙·٠● S l y n x ●٠·˙)",
+    "url": "https://github.com/SlynxCZ/MapChooser_s2m",
+    "version": "{{semver}} @ {{github-sha}}"
+}
